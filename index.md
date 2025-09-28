@@ -14,3 +14,5 @@
 
 \*Larry Plotter y El Misterio del Hacker
 
+\*Larry Plotter y Los Comics de la Muerte
+
